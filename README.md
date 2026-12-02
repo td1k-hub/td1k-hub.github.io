@@ -1,15 +1,14 @@
 # 김서영 | Portfolio
 
-AI·SW 개발 포트폴리오입니다. 순수 HTML, CSS, JavaScript로 구성되어 별도 설치나 빌드가 필요 없습니다.
+AI·SW 개발 포트폴리오입니다. 정적 HTML, CSS, JavaScript로 구성되어 별도 설치나 빌드 없이 `index.html`을 브라우저에서 열 수 있습니다.
 
-- 메인 페이지: `index.html`
-- 프로젝트 정보: `index.html` 하단의 `projects` 배열
-- 주요 기능: 프로젝트 필터, 상세 모달, 다크 모드, 반응형 레이아웃
+- `index.html`은 페이지와 프로젝트 상세 창의 구조를 담습니다.
+- `styles.css`는 반응형 레이아웃과 라이트·다크 테마를 정의합니다.
+- `projects.js`에서 프로젝트 소개, 담당 역할, 구현 흐름과 검증 내용을 수정할 수 있습니다.
+- `script.js`는 프로젝트 카드, 필터, 상세 창, 테마 전환을 연결합니다.
 
-## GitHub Pages 배포
+## GitHub Pages
 
-Settings → Pages → Build and deployment에서 Source를 Deploy from a branch로 설정하고, `main` 브랜치의 `/ (root)`를 선택한 후 Save합니다.
+GitHub의 **Settings → Pages**에서 **Deploy from a branch**를 선택하고, `main` 브랜치의 `/ (root)`를 지정합니다.
 
-사이트 주소: https://td1k-hub.github.io/
-
-프로젝트 상세 내용은 실제 구현 및 본인 기여도를 확인한 뒤 수정합니다. 미확인 프로젝트는 정리 중으로 표시했습니다.
+[배포 페이지](https://td1k-hub.github.io/)
